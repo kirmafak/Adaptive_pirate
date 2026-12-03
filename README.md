@@ -260,7 +260,7 @@ adaptive-pirate/
 ```
 
 ### 8.3 UML дiаграма
-![[UML_diagram.png]]
+![[[UML_diagram.png]](https://github.com/kirmafak/Adaptive_pirate/blob/main/UML_diagram.png)]
 ## Поза скоупом
 
 Наступне свідомо НЕ реалізується в базовій версії:
